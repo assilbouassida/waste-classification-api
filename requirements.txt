@@ -1,0 +1,10 @@
+torch --extra-index-url https://download.pytorch.org/whl/cpu
+torchvision --extra-index-url https://download.pytorch.org/whl/cpu
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+Flask
+flask-cors
+Pillow
+gunicorn
